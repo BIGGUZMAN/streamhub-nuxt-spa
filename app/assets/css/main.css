@@ -1,0 +1,30 @@
+/* app/assets/css/main.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  /* El editor ya no debería marcar error aquí tras el paso 1 */
+  @apply bg-neutral-950; 
+}
+
+/* Scrollbar moderno */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #dc2626;
+}
+
+/* Efecto Glassmorphism corregido para Safari/iOS */
+.backdrop-blur-sm {
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
